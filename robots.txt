@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samratroy2212-beep.github.io/mun--academy-/sitemap.xml
