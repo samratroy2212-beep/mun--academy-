@@ -272,14 +272,77 @@ button.float-tag{border:0;cursor:pointer;font-family:inherit;z-index:3;transitio
 @media(prefers-reduced-motion:reduce){.country-stage.reveal .country-gavel,.country-stage.reveal .country-flag,.country-stage.reveal .country-reveal-copy,.country-stage.reveal .country-stage-map,.country-stage.reveal:before{animation:none!important;opacity:1!important;transform:none!important}}
 
 
-/* Founder story cinematic */
-.about-film-cta{position:relative;overflow:hidden;margin:10px auto 30px;max-width:1240px;border:1px solid rgba(201,170,111,.3);border-radius:24px;background:linear-gradient(115deg,#06101d,#10243d 55%,#080e17);padding:clamp(26px,5vw,58px);display:flex;align-items:center;justify-content:space-between;gap:24px;color:#fff}
-.about-film-cta:before{content:"";position:absolute;width:420px;height:420px;right:-130px;top:-210px;border-radius:50%;border:1px solid rgba(213,181,116,.22);box-shadow:0 0 0 38px rgba(213,181,116,.035),0 0 0 78px rgba(213,181,116,.025;);pointer-events:none}
-.about-film-cta .film-kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#d3b47c;margin-bottom:12px}.about-film-cta h2{font-size:clamp(28px,4vw,48px);line-height:1.06;max-width:720px;margin:0 0 12px;letter-spacing:-.04em}.about-film-cta p{color:#b9c8d7;max-width:650px;margin:0}.about-film-play{flex-shrink:0;border:1px solid #d3b47c;background:#d3b47c;color:#081321;border-radius:999px;padding:15px 22px;font-weight:800;cursor:pointer;display:flex;gap:12px;align-items:center;transition:transform .2s,background .2s}.about-film-play:hover{transform:translateY(-3px);background:#e4c98e}
-#munStoryFilm{position:fixed;inset:0;z-index:99999;background:#02050a;color:#fff;display:none;overflow:hidden;font-family:inherit}#munStoryFilm.open{display:block}.film-scene{position:absolute;inset:0;opacity:0;transform:scale(1.04);transition:opacity 1.2s ease,transform 8s ease;overflow:hidden}.film-scene.active{opacity:1;transform:scale(1)}.film-bg{position:absolute;inset:-5%;background:linear-gradient(125deg,#06101c,#10243b 45%,#060b13);transition:filter 1s}.film-scene[data-scene="1"] .film-bg{background:radial-gradient(ellipse at 50% 75%,#334a62 0%,#12273d 35%,#03060b 75%)}.film-scene[data-scene="2"] .film-bg{background:radial-gradient(ellipse at 25% 70%,#5b4a35 0%,#17283b 30%,#04070c 75%)}.film-scene[data-scene="3"] .film-bg{background:radial-gradient(ellipse at 75% 55%,#234a59 0%,#10263b 35%,#03060b 78%)}.film-scene[data-scene="4"] .film-bg{background:radial-gradient(ellipse at 50% 55%,#4b3b2b 0%,#14243a 34%,#03060b 78%)}.film-scene[data-scene="5"] .film-bg{background:radial-gradient(ellipse at 50% 45%,#1b4260 0%,#0a1c2e 38%,#020509 78%)}
-.film-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.88),transparent 65%),linear-gradient(90deg,rgba(0,0,0,.4),transparent 70%);opacity:.8}.film-atmosphere{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.012) 4px),radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.55));pointer-events:none}.film-visual{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:min(80vw,900px);height:min(50vh,480px);opacity:.25;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5));pointer-events:none}.film-visual svg{width:100%;height:100%}.film-content{position:absolute;left:clamp(24px,9vw,140px);right:clamp(24px,9vw,140px);bottom:clamp(110px,16vh,175px);max-width:1000px}.film-eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#d5b879;margin-bottom:18px}.film-title{font-size:clamp(34px,7vw,86px);font-weight:850;line-height:.99;letter-spacing:-.055em;margin:0 0 20px;text-wrap:balance;text-shadow:0 5px 40px #0008}.film-copy{font-size:clamp(16px,2vw,23px);line-height:1.55;color:#d2dce7;max-width:800px;margin:0}.film-copy strong{color:#fff}.film-controls{position:absolute;left:clamp(20px,5vw,70px);right:clamp(20px,5vw,70px);bottom:28px;display:flex;align-items:center;gap:16px;z-index:10}.film-progress{display:flex;gap:5px;flex:1}.film-progress span{height:3px;background:#ffffff32;flex:1;overflow:hidden;border-radius:4px}.film-progress span.done{background:#d5b879}.film-progress span.current{background:linear-gradient(90deg,#d5b879 50%,#ffffff30 50%)}.film-control{border:1px solid #ffffff38;background:#08111d99;color:#fff;padding:10px 14px;border-radius:99px;cursor:pointer;font-size:13px}.film-control:hover{background:#ffffff20}.film-counter{font-variant-numeric:tabular-nums;color:#d8e0e8;font-size:12px;letter-spacing:.12em;min-width:54px;text-align:center}.film-close{position:absolute;top:24px;right:28px;z-index:11;border:1px solid #ffffff44;background:#07111c99;color:#fff;width:42px;height:42px;border-radius:50%;font-size:22px;cursor:pointer}.film-final-mark{color:#d5b879;font-size:clamp(23px,4vw,50px);letter-spacing:.16em;font-weight:900;margin-top:25px}.film-final-tag{font-size:12px;letter-spacing:.18em;color:#e8e9eb;margin-top:10px}.film-scene[data-scene="5"] .film-content{bottom:24%;text-align:center;left:8%;right:8%;max-width:none}.film-scene[data-scene="5"] .film-copy{margin:0 auto}.film-scene[data-scene="5"] .film-title{font-size:clamp(30px,6vw,70px)}
-@media(max-width:700px){.about-film-cta{display:block}.about-film-play{margin-top:24px}.film-controls{gap:8px;bottom:18px}.film-control{padding:9px 11px;font-size:12px}.film-content{bottom:115px}.film-visual{width:100vw;height:40vh}.film-close{top:16px;right:16px}}
-@media(prefers-reduced-motion:reduce){.film-scene,.about-film-play{transition:none}}
+
+/* About MUN Academy — founder story */
+.about-view{max-width:1200px;padding:46px 24px 92px}
+.about-hero{position:relative;overflow:hidden;margin-bottom:70px;padding:clamp(30px,5.4vw,64px);border:1px solid #c6a45a50;border-radius:28px;background:radial-gradient(circle at 88% 15%,#2a6270 0,transparent 34%),linear-gradient(125deg,#0b1d31 0%,#153a58 66%,#0b4d59 100%);box-shadow:0 26px 70px #10243d18;color:#fff}
+.about-hero:before,.about-hero:after{content:"";position:absolute;pointer-events:none;border:1px solid #e4c77b34;border-radius:50%;width:390px;height:390px;right:-170px;top:-210px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05}
+.about-hero:after{width:250px;height:250px;right:-96px;top:-140px;border-color:#e4c77b55}
+.about-eyebrow{position:relative;z-index:1;display:flex;align-items:center;gap:11px;color:#e4c77b;font-size:10px;font-weight:900;letter-spacing:.22em;margin-bottom:26px}
+.about-eyebrow-line{width:32px;height:1px;background:#d6b86e}
+.about-hero-content{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:48px;align-items:end}
+.about-hero .crumb{color:#d9c58f}
+.about-hero-copy h1{max-width:760px;color:#fff;font-size:clamp(42px,6.2vw,74px);line-height:1.01;letter-spacing:-.055em;margin:14px 0 20px}
+.about-hero-copy h1 span{color:#e4c77b}
+.about-hero-copy .lead{max-width:690px;color:#d8e4ed;font-size:clamp(17px,2vw,20px);line-height:1.65;margin:0}
+ .about-founder-note{position:relative;isolation:isolate;overflow:hidden;padding:22px 22px 20px;border:1px solid #e4c77b55;border-radius:18px;background:linear-gradient(145deg,#ffffff12,#ffffff06 72%);backdrop-filter:blur(8px);box-shadow:0 12px 34px #06152620,inset 0 1px 0 #ffffff18;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.about-founder-note:before{content:"";position:absolute;z-index:-1;pointer-events:none;width:170px;height:170px;right:-95px;top:-105px;border:1px solid #e4c77b42;border-radius:50%;box-shadow:0 0 0 18px #ffffff06,0 0 0 38px #ffffff04;transition:transform .55s ease,opacity .35s ease}
+.about-founder-note:after{content:"";position:absolute;pointer-events:none;left:22px;right:22px;top:0;height:1px;background:linear-gradient(90deg,transparent,#f0d58d,transparent);opacity:.55}
+.about-founder-note:hover,.about-founder-note:focus-within{transform:translateY(-5px);border-color:#e4c77bb5;box-shadow:0 20px 46px #06152635,0 0 0 1px #e4c77b1c,inset 0 1px 0 #ffffff24}
+.about-founder-note:hover:before,.about-founder-note:focus-within:before{transform:scale(1.18) translate(-8px,8px);opacity:.95}
+.about-founder-note small{display:block;color:#e4c77b;font-size:9px;font-weight:900;letter-spacing:.14em;line-height:1.5}
+.about-founder-note strong{display:block;color:white;font-size:22px;line-height:1.2;margin-top:10px}
+.about-founder-note p{margin:4px 0 0;color:#d4e0e9;font-size:13px}
+.about-founder-note .note-rule{width:46px;height:1px;background:#d3b46b;margin:17px 0 13px;box-shadow:0 0 12px #d3b46b55}
+.about-founder-note em{display:block;color:#c1d0db;font:italic 14px/1.65 Georgia,serif}
+.about-founder-more{position:relative;margin-top:17px;border-top:1px solid #e4c77b35;padding-top:12px}
+.about-founder-more summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;cursor:pointer;color:#f0d58d;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;outline:none}
+.about-founder-more summary::-webkit-details-marker{display:none}
+.about-founder-more summary:focus-visible{outline:2px solid #f0d58d;outline-offset:5px;border-radius:3px}
+.about-founder-more summary b{display:grid;place-items:center;width:23px;height:23px;border:1px solid #e4c77b72;border-radius:50%;font-size:16px;font-weight:400;line-height:1;color:#f0d58d;transition:transform .25s ease,background .25s ease,color .25s ease}
+.about-founder-more[open] summary b{transform:rotate(45deg);background:#e4c77b;color:#102b46}
+.about-founder-more-body{padding:12px 0 2px;animation:founderNoteReveal .32s ease both}
+.about-founder-more-body p{margin:0;color:#d7e2eb;font-size:13px;line-height:1.75}
+.about-founder-more-body span{display:block;margin-top:10px;color:#e4c77b;font:italic 13px Georgia,serif;text-align:right}
+@keyframes founderNoteReveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.about-story{max-width:1020px;margin:0 auto}
+.about-chapter{display:grid;grid-template-columns:116px minmax(0,1fr);gap:30px;padding:42px 0 46px;border-bottom:1px solid #dce4eb}
+.about-chapter:first-child{padding-top:0}
+.about-chapter-index{padding-top:8px;color:#a7833c;font-size:12px;font-weight:900;letter-spacing:.16em}
+.about-chapter-index span{display:block;color:#c6a45a;font:500 42px/1 Georgia,serif;letter-spacing:-.05em;margin-bottom:10px}
+.about-chapter-copy h2{color:#10243d;font-size:clamp(27px,3.7vw,40px);line-height:1.12;letter-spacing:-.04em;margin:0 0 18px}
+.about-chapter-copy p{max-width:790px;color:#536579;font-size:16px;line-height:1.9;margin:0 0 15px}
+.about-chapter-copy p:last-child{margin-bottom:0}
+.about-mission-panel{position:relative;isolation:isolate;overflow:hidden;margin:58px 0 24px;padding:clamp(30px,5vw,52px);border:1px solid #c6a45a66;border-radius:25px;background:radial-gradient(circle at 92% 12%,#276375 0,transparent 34%),linear-gradient(120deg,#0c1e33,#153e5b 65%,#0b5360);color:white}
+.about-mission-panel:after{content:"";position:absolute;z-index:-1;width:340px;height:340px;right:-130px;top:-150px;border:1px solid #e4c77b50;border-radius:50%;box-shadow:0 0 0 32px #ffffff08,0 0 0 70px #ffffff05}
+.about-mission-label{color:#e4c77b;font-size:10px;font-weight:900;letter-spacing:.21em}
+.about-mission-panel h2{max-width:760px;color:white;font-size:clamp(30px,4.6vw,48px);line-height:1.08;letter-spacing:-.04em;margin:14px 0 22px}
+.about-mission-panel p{position:relative;max-width:820px;color:#d4e1eb;font-size:15px;line-height:1.9;margin:0 0 15px}
+.about-mission-panel .btn{position:relative;margin-top:15px}
+.about-closing{position:relative;overflow:hidden;margin-top:26px;padding:clamp(34px,6vw,66px) 25px;border:1px solid #d2b66e;border-radius:26px;background:linear-gradient(135deg,#f2efe6,#fffdf7 58%,#eaf2f3);text-align:center;box-shadow:0 15px 40px #10243d0d}
+.about-closing:before{content:"";position:absolute;width:230px;height:230px;left:-120px;bottom:-160px;border:1px solid #c6a45a55;border-radius:50%;box-shadow:0 0 0 25px #c6a45a0a,0 0 0 52px #c6a45a08}
+.about-closing-label{position:relative;color:#9a7837;font-size:10px;font-weight:900;letter-spacing:.22em}
+.about-closing-line{position:relative;max-width:950px;margin:18px auto 0;color:#10243d;font:500 clamp(34px,5.2vw,62px)/1.12 Georgia,serif;letter-spacing:-.035em}
+.about-closing-line strong{color:#a17a31;font-weight:600}
+/* Founder sign-off: a more expressive navy, teal and gold finish. */
+.about-closing{isolation:isolate;border:1px solid #dfc477;background:radial-gradient(ellipse at 50% -15%,#2b6276 0,transparent 48%),radial-gradient(circle at 92% 100%,#c6a45a22 0,transparent 29%),linear-gradient(132deg,#071629 0%,#102b46 57%,#0b4652 100%);box-shadow:0 28px 68px #0615262b,inset 0 1px 0 #ffffff22}
+.about-closing:before{width:300px;height:300px;left:-155px;bottom:-205px;border-color:#e4c77b60;box-shadow:0 0 0 28px #e4c77b0d,0 0 0 58px #e4c77b08,0 0 48px #d6b86e12}
+.about-closing:after{content:"";position:absolute;z-index:-1;pointer-events:none;width:300px;height:300px;right:-150px;top:-205px;border:1px solid #e4c77b45;border-radius:50%;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05;animation:aboutClosingAura 8s ease-in-out infinite alternate}
+.about-closing-label{color:#e4c77b}
+.about-closing-line{color:#fff;text-shadow:0 3px 28px #00000025}
+.about-closing-line strong{color:#f0cf7b;text-shadow:0 0 24px #e4c77b45}
+.about-signature{position:relative;display:flex;flex-direction:column;align-items:center;gap:9px;margin:36px auto 0;padding-top:22px;max-width:390px;animation:aboutSignatureReveal .9s .18s both}
+.about-signature:before{content:"";width:58px;height:1px;background:linear-gradient(90deg,transparent,#e4c77b,transparent);box-shadow:0 0 13px #e4c77b66}
+.about-signature-role{color:#e4c77b;font-size:10px;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+.about-signature-name{color:#fff;font:italic 500 clamp(25px,3.1vw,34px)/1.2 Georgia,serif;letter-spacing:.005em;text-shadow:0 3px 22px #00000035}
+@keyframes aboutClosingAura{from{transform:translate3d(0,0,0) scale(.96);opacity:.55}to{transform:translate3d(-10px,12px,0) scale(1.04);opacity:1}}
+@keyframes aboutSignatureReveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.about-signature{margin-top:29px;padding-top:19px}.about-signature-role{font-size:8px;letter-spacing:.16em}}
+@media(prefers-reduced-motion:reduce){.about-closing:after,.about-signature{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.about-founder-note,.about-founder-note:before,.about-founder-more summary b{transition:none!important}.about-founder-more-body{animation:none!important}}
+@media(max-width:900px){.about-hero-content{grid-template-columns:1fr 250px;gap:24px}.about-chapter{grid-template-columns:78px minmax(0,1fr);gap:22px}}
+@media(max-width:650px){.about-view{padding:30px 17px 64px}.about-hero{margin-bottom:44px;padding:29px 23px;border-radius:21px}.about-hero-content{grid-template-columns:1fr;gap:24px}.about-hero-copy h1{font-size:clamp(39px,11vw,55px)}.about-founder-note{max-width:none}.about-chapter{grid-template-columns:46px minmax(0,1fr);gap:15px;padding:30px 0 34px}.about-chapter-index{font-size:9px}.about-chapter-index span{font-size:31px}.about-chapter-copy h2{font-size:27px;margin-bottom:13px}.about-chapter-copy p{font-size:15px;line-height:1.82}.about-mission-panel{margin-top:40px;padding:28px 23px;border-radius:21px}.about-closing{padding:36px 20px;border-radius:21px}.about-closing-line{font-size:clamp(34px,9vw,47px)}}
+
 </style><style id="country-gavel-cinematic-v2">
 .country-stage{min-height:560px;isolation:isolate;background:radial-gradient(ellipse at 50% 16%,#263f5c 0,#132b45 32%,#071425 76%,#030914 100%);transition:min-height .5s,padding .5s}
 .country-stage:before,.country-stage:after{border-color:#d8b86b18!important}
@@ -346,9 +409,61 @@ button.float-tag{border:0;cursor:pointer;font-family:inherit;z-index:3;transitio
 @keyframes sc-orbit{to{transform:rotate(360deg)}}@keyframes sc-wave{to{height:28px}}
 @media(max-width:600px){.sc-stats{grid-template-columns:repeat(3,1fr)}.sc-stat{padding:9px 5px}.sc-stat strong{font-size:18px}.sc-stage{min-height:190px}.sc-orbit{width:160px;height:160px}}
 </style>
+<style id="founder-role-emphasis-v4">
+/* Founder identity banner: keep the full gold panel and make FOUNDER fill it confidently. */
+.about-founder-note > .founder-role-badge{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:88px;
+  box-sizing:border-box;
+  margin:0 0 12px;
+  padding:18px 24px;
+  border:1px solid #fff0be;
+  border-radius:14px;
+  background:linear-gradient(112deg,#f5dfa2 0%,#e5c675 52%,#caa34f 100%);
+  color:#102b46 !important;
+  font-size:10px;
+  font-weight:950;
+  letter-spacing:.16em;
+  line-height:1.3;
+  text-align:center;
+  white-space:nowrap;
+  box-shadow:0 9px 26px #d6b86e55,inset 0 1px 0 #ffffffc9, inset 0 -2px 0 #9a742b22;
+  text-shadow:none;
+  transition:transform .24s ease,box-shadow .24s ease,filter .24s ease;
+}
+.about-founder-note > .founder-role-badge .founder-role-text{
+  display:block;
+  min-width:0;
+  max-width:100%;
+  white-space:nowrap;
+  color:#102b46;
+  font-size:clamp(22px,2.8vw,26px);
+  font-weight:950;
+  letter-spacing:.18em;
+  line-height:1;
+  text-shadow:0 1px 0 #fff4d2;
+}
+.about-founder-note:hover > .founder-role-badge,
+.about-founder-note:focus-within > .founder-role-badge{
+  transform:translateY(-2px);
+  filter:saturate(1.08) brightness(1.025);
+  box-shadow:0 13px 30px #d6b86e66,inset 0 1px 0 #ffffffd8,inset 0 -2px 0 #9a742b22;
+}
+@media(max-width:650px){
+  .about-founder-note > .founder-role-badge{min-height:82px;padding:16px 16px;margin-bottom:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .about-founder-note > .founder-role-badge{transition:none!important}
+}
+</style>
+
+
 </head>
 <body>
-<div aria-label="Welcome to MUN Academy" aria-modal="true" id="gavelIntro" role="dialog"><div class="gv-flash"></div><button class="gv-skipbtn" id="gvSkip" type="button">Skip intro ›</button><div aria-label="Choose sound" class="gv-gate" id="gvGate" role="group"><div class="gv-gate-in"><small>MUN Academy</small><button class="gv-enter" id="gvEnter" type="button">▶ Enter with sound</button><button class="gv-mute" id="gvMute" type="button">Continue without sound</button></div></div><div class="gv-stage"><svg aria-hidden="true" focusable="false" viewbox="0 0 600 440"><defs>
+<div aria-label="Welcome to MUN Academy" aria-modal="true" id="gavelIntro" role="dialog"><div class="gv-flash"></div><audio id="gavelHitAudio" preload="auto" src="gavel-triple.wav" style="display:none"></audio><button class="gv-skipbtn" id="gvSkip" type="button">Skip intro ›</button><div aria-label="Choose sound" class="gv-gate" id="gvGate" role="group"><div class="gv-gate-in"><small>MUN Academy</small><button class="gv-enter" id="gvEnter" type="button">▶ Enter with sound</button><button class="gv-mute" id="gvMute" type="button">Continue without sound</button></div></div><div class="gv-stage"><svg aria-hidden="true" focusable="false" viewbox="0 0 600 440"><defs>
 <lineargradient id="gvCylBlock" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2a1708"></stop><stop offset=".14" stop-color="#5e3b1c"></stop><stop offset=".34" stop-color="#b07a3d"></stop><stop offset=".46" stop-color="#cf9852"></stop><stop offset=".68" stop-color="#7d5226"></stop><stop offset=".9" stop-color="#3a2210"></stop><stop offset="1" stop-color="#1e1006"></stop></lineargradient>
 <lineargradient id="gvCylHead" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2e1a0b"></stop><stop offset=".12" stop-color="#65401f"></stop><stop offset=".3" stop-color="#bb8444"></stop><stop offset=".41" stop-color="#dfb06a"></stop><stop offset=".6" stop-color="#9a652f"></stop><stop offset=".84" stop-color="#55351a"></stop><stop offset="1" stop-color="#22120a"></stop></lineargradient>
 <lineargradient id="gvHandle" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#bf8845"></stop><stop offset=".2" stop-color="#d9a560"></stop><stop offset=".55" stop-color="#97612d"></stop><stop offset="1" stop-color="#37200d"></stop></lineargradient>
@@ -393,32 +508,18 @@ button.float-tag{border:0;cursor:pointer;font-family:inherit;z-index:3;transitio
 <ellipse cx="237.4" cy="186" fill="none" opacity=".7" rx="33" ry="8" stroke="#3a2210" stroke-width="1.2"></ellipse>
 </g></svg><div class="gv-text"><div class="gv-orders"><div class="gv-order o1">ORDER.</div><div class="gv-order o2">ORDER.</div><div class="gv-order o3">ORDER.</div></div><div class="gv-welcome"><small>Welcome to MUN Academy</small><b>Your World. <i>Your Voice.</i></b></div></div></div></div>
 <script>try{if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches&&!/[?&]intro/.test(location.search))document.documentElement.classList.add('gv-skip')}catch(e){}
-/* MUN Academy founder story cinematic */
-let munFilmIndex=0,munFilmTimer=null,munFilmPaused=false,munFilmSound=false,munFilmAudio=null,munFilmGain=null;
-const munFilmScenes=()=>Array.from(document.querySelectorAll('#munStoryFilm .film-scene'));
-function openMunStoryFilm(){const film=document.getElementById('munStoryFilm');film.classList.add('open');document.body.style.overflow='hidden';munFilmIndex=0;munFilmPaused=false;filmShowScene();filmStartTimer();}
-function closeMunStoryFilm(){document.getElementById('munStoryFilm').classList.remove('open');document.body.style.overflow='';clearInterval(munFilmTimer);munFilmStopSound();}
-function filmShowScene(){munFilmScenes().forEach((s,i)=>s.classList.toggle('active',i===munFilmIndex));const bars=document.querySelectorAll('#filmProgress span');bars.forEach((b,i)=>{b.classList.toggle('done',i<munFilmIndex);b.classList.toggle('current',i===munFilmIndex)});document.getElementById('filmCounter').textContent=String(munFilmIndex+1).padStart(2,'0')+' / 05';document.getElementById('filmNextBtn').textContent=munFilmIndex===4?'Replay ↻':'Next →';}
-function filmStartTimer(){clearInterval(munFilmTimer);if(munFilmPaused)return;munFilmTimer=setInterval(()=>filmNext(),8500);}
-function filmNext(){if(munFilmIndex<4){munFilmIndex++;filmShowScene();filmStartTimer();}else{munFilmIndex=0;filmShowScene();filmStartTimer();}}
-function filmTogglePause(){munFilmPaused=!munFilmPaused;document.getElementById('filmPauseBtn').textContent=munFilmPaused?'▶ Play':'Ⅱ Pause';if(munFilmPaused)clearInterval(munFilmTimer);else filmStartTimer();}
-function filmToggleSound(){munFilmSound=!munFilmSound;document.getElementById('filmSoundBtn').textContent=munFilmSound?'♫ Sound on':'♫ Sound off';if(munFilmSound)munFilmStartSound();else munFilmStopSound();}
-function munFilmStartSound(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;munFilmAudio=munFilmAudio||new C();if(munFilmAudio.state==='suspended')munFilmAudio.resume();munFilmGain=munFilmAudio.createGain();munFilmGain.gain.value=.035;munFilmGain.connect(munFilmAudio.destination);const notes=[110,146.83,164.81,220];notes.forEach((f,i)=>{const o=munFilmAudio.createOscillator(),g=munFilmAudio.createGain();o.type='sine';o.frequency.value=f;o.detune.value=(i-2)*3;g.gain.value=.16/(i+1);o.connect(g);g.connect(munFilmGain);o.start();o.stop(munFilmAudio.currentTime+14);});}catch(e){}}
-function munFilmStopSound(){if(munFilmGain){try{munFilmGain.gain.setTargetAtTime(0,munFilmAudio.currentTime,.2)}catch(e){}}}
-document.addEventListener('keydown',e=>{if(!document.getElementById('munStoryFilm').classList.contains('open'))return;if(e.key==='Escape')closeMunStoryFilm();if(e.key==='ArrowRight')filmNext();if(e.key===' '){e.preventDefault();filmTogglePause();}});
+
 </script>
 <noscript><style>#gavelIntro{display:none!important}</style></noscript>
 <a class="skip" href="#main">Skip to content</a>
-<header class="topbar"><nav aria-label="Main navigation" class="nav"><a class="brand" href="#home" onclick="showHome()"><img alt="MUN Academy emblem" class="brandmark" src="mun-academy-emblem.png"/><span class="brand-copy"><span class="brand-name">MUN ACADEMY</span><small class="brand-tagline">THE ONLY GUIDE YOU EVER NEED</small></span></a><button aria-label="Open navigation" class="menu" onclick="toggleMenu()">☰</button><div class="navlinks" id="navlinks"><a href="#learn" onclick="navigate('learn')">Learn</a><a href="#glossary" onclick="navigate('glossary')">Glossary</a><a href="#procedures" onclick="navigate('procedures')">Procedures</a><a href="blocs.html">Blocs &amp; Alliances</a><a href="#law" onclick="navigate('law')">Legal context</a><a href="#tools" onclick="navigate('tools')">Tools</a><a class="nav-crisis" href="#crisis" onclick="navigate('crisis')">CRISIS</a><a href="#resources" onclick="navigate('resources')">Resources</a></div><button class="navbtn" onclick="navigate('learn')">Start learning ↗</button></nav></header>
+<header class="topbar"><nav aria-label="Main navigation" class="nav"><a class="brand" href="#home" onclick="showHome()"><img alt="MUN Academy emblem" class="brandmark" src="mun-academy-emblem.png"/><span class="brand-copy"><span class="brand-name">MUN ACADEMY</span><small class="brand-tagline">THE ONLY GUIDE YOU EVER NEED</small></span></a><button aria-label="Open navigation" class="menu" onclick="toggleMenu()">☰</button><div class="navlinks" id="navlinks"><a href="#about" onclick="navigate('about')">About</a><a href="#learn" onclick="navigate('learn')">Learn</a><a href="#glossary" onclick="navigate('glossary')">Glossary</a><a href="#procedures" onclick="navigate('procedures')">Procedures</a><a href="blocs.html">Blocs &amp; Alliances</a><a href="#law" onclick="navigate('law')">Legal context</a><a href="#tools" onclick="navigate('tools')">Tools</a><a class="nav-crisis" href="#crisis" onclick="navigate('crisis')">CRISIS</a><a href="#resources" onclick="navigate('resources')">Resources</a></div><button class="navbtn" onclick="navigate('learn')">Start learning ↗</button></nav></header>
 <main id="main">
 <div class="home2" id="homePage">
 <section class="hero2"><div class="hero2-in"><div class="hero2-copy"><div class="eyebrow">MUN Academy · The diplomatic learning experience</div><h1><span>Think Globally.</span><span class="gold">Speak Diplomatically.</span></h1><p class="tagline">Research. Debate. Negotiate.</p><p class="lede">Build the skills to research nations, debate global challenges, negotiate solutions and become a confident MUN delegate.</p><div class="actions"><a class="btn primary" href="#learn" onclick="navigate('learn')">Start learning <span>→</span></a><a class="btn secondary" href="#simulator" onclick="navigate('simulator')">Explore the simulator</a></div><div class="hero-note">Real UN frameworks · Practical exercises · Student-friendly lessons</div></div><div aria-label="Interactive globe: choose International law, Global dialogue or Your voice matters" class="globe-wrap"><div class="orbit"></div><div class="orbit2"></div><div class="globe"><canvas aria-hidden="true" id="globeCanvas"></canvas></div><button aria-haspopup="dialog" class="float-tag tag1" onclick="spinGlobeTo('law')" type="button">International law <span aria-hidden="true">→</span></button><button aria-haspopup="dialog" class="float-tag tag2" onclick="spinGlobeTo('dialogue')" type="button">Global dialogue <span aria-hidden="true">→</span></button><button aria-haspopup="dialog" class="float-tag tag3" onclick="spinGlobeTo('voice')" type="button">Your voice matters <span aria-hidden="true">→</span></button></div></div></section>
 <div class="stats rv"><div><b data-count="3">3</b><span>Learning paths</span></div><div><b data-count="46">46</b><span>Key treaties explained</span></div><div><b data-count="4">4</b><span>Delegate tools</span></div><div><b data-count="7">7</b><span>Official research sources</span></div></div>
 <div aria-hidden="true" class="ticker"><div class="ticker-track"><span>Learn authentic UN procedure</span><span>Understand international law</span><span>Practise through simulations</span><span>Build diplomatic confidence</span><span>Learn authentic UN procedure</span><span>Understand international law</span><span>Practise through simulations</span><span>Build diplomatic confidence</span></div></div>
 <section class="section about rv"><div class="about-grid"><div><div class="kicker">What is Model UN?</div><h2>Be the voice of a nation.</h2></div><p>Model United Nations is a simulation where students act as delegates of countries, debate a global issue in a committee, negotiate with each other and draft a resolution. You succeed by representing your country's real position accurately and respectfully.</p></div><div class="skills"><div><i>01</i>Research</div><div><i>02</i>Public speaking</div><div><i>03</i>Negotiation</div><div><i>04</i>Critical thinking</div><div><i>05</i>Diplomacy</div><div><i>06</i>Leadership</div></div></section>
-<section class="section rv" aria-label="The story behind MUN Academy" style="padding-top:8px;padding-bottom:30px">
-<div class="about-film-cta"><div><div class="film-kicker">A story worth sharing</div><h2>It started with helping others.</h2><p>Discover why MUN Academy was created — and the idea behind making diplomacy easier to learn.</p></div><button class="about-film-play" type="button" onclick="openMunStoryFilm()"><span aria-hidden="true">▶</span> Watch our story</button></div>
-</section>
+
 <section class="section rv" id="learn"><div class="section-head"><div><div class="kicker">Choose your pathway</div><h2>Your journey into diplomacy</h2></div><p>Whether this is your first committee or your tenth conference, follow a learning path that meets you where you are.</p></div><div class="grid levels"><article class="card level beginner" data-n="01"><div class="eyebrow">01 · Foundation</div><h3>Beginner<br/>First Steps</h3><p>Understand MUN, represent a country and deliver your first speech.</p><a class="arrow" href="#learn" onclick="navigate('learn','beginner')">Explore beginner path →</a></article><article class="card level intermediate" data-n="02"><div class="eyebrow">02 · Application</div><h3>Intermediate<br/>Delegate Development</h3><p>Research deeply, debate strategically and draft resolutions.</p><a class="arrow" href="#learn" onclick="navigate('learn','intermediate')">Explore intermediate path →</a></article><article class="card level advanced" data-n="03"><div class="eyebrow">03 · Mastery</div><h3>Advanced<br/>Diplomatic Leadership</h3><p>Apply legal reasoning, negotiate and lead complex discussions.</p><a class="arrow" href="#learn" onclick="navigate('learn','advanced')">Explore advanced path →</a></article></div></section>
 <section class="section rv" style="padding-top:10px"><div class="split"><div class="feature-panel"><div class="eyebrow">Practise what you learn</div><h3>Step inside your own committee.</h3><p>Try a guided committee session. Take the floor, propose motions, manage a speakers' list and hold a simulated vote.</p><button class="btn primary" onclick="navigate('simulator')">Enter the simulator →</button><div class="orb"></div></div><div class="feature-list"><div class="feature-row"><div><b>Speechcraft studio</b><small>Structure speeches, estimate timing and practise diplomatic delivery.</small></div></div><div class="feature-row"><div><b>International law library</b><small>Understand the UN Charter, UNCLOS and human rights treaties.</small></div></div><div class="feature-row"><div><b>Resolution builder</b><small>Turn policy ideas into clear preambulatory and operative clauses.</small></div></div><div class="feature-row"><div><b>Research with credible sources</b><small>Start with official UN documents and treaty databases.</small></div></div></div></div></section>
 <div class="crisis-band rv"><div class="crisis-in"><div><div class="kicker red">CRISIS</div><h2>Hold your position under pressure.</h2><p>Learn how to defend your country, study a worked Article 51 example, then enter the crisis room with your own country.</p></div><div class="actions"><a class="btn red" href="#crisis" onclick="navigate('crisis')">Defend your country →</a><a class="btn secondary" href="#crisis" onclick="navigate('crisis','room')">Enter the crisis room</a><a class="btn secondary" href="#crisis" onclick="navigate('crisis','map')">Global crisis map</a></div></div></div>
@@ -442,8 +543,87 @@ document.addEventListener('keydown',e=>{if(!document.getElementById('munStoryFil
 <section class="view" id="view-resources"><div class="crumb">Academy / Resource library</div><h1>Resources for prepared delegates.</h1><p class="lead">Use official sources for research and these practical guides to prepare for committee.</p><div class="grid"><article class="card"><h3>Position paper structure</h3><p>Country, committee, agenda, background, national position, previous action and solutions.</p><button class="smallbtn" onclick="navigate('tools','position')">Open planner</button></article><article class="card"><h3>Resolution clauses</h3><p>Understand preambulatory and operative clauses and their different purposes.</p><button class="smallbtn" onclick="navigate('tools','resolution')">Open builder</button></article><article class="card"><h3>Speech timing cards</h3><p>Plan a focused 30, 60 or 90-second speech.</p><button class="smallbtn" onclick="navigate('tools','timing')">Open timer guide</button></article></div><div class="content-panel" style="margin-top:22px"><h2>Official research sources</h2><div class="table-wrap"><table><thead><tr><th>Source</th><th>Use it for</th></tr></thead><tbody><tr><td><a href="https://www.un.org/en/about-us/un-charter" rel="noopener" target="_blank">UN Charter</a></td><td>UN purposes, principles and powers</td></tr><tr><td><a href="https://digitallibrary.un.org/" rel="noopener" target="_blank">UN Digital Library</a></td><td>Official resolutions, reports and records</td></tr><tr><td><a href="https://treaties.un.org/" rel="noopener" target="_blank">UN Treaty Collection</a></td><td>Treaty texts, signatures and ratifications</td></tr><tr><td><a href="https://www.ohchr.org/" rel="noopener" target="_blank">OHCHR</a></td><td>Human rights treaties and materials</td></tr><tr><td><a href="https://www.un.org/depts/los/" rel="noopener" target="_blank">UN Division for Ocean Affairs and the Law of the Sea</a></td><td>UNCLOS and ocean law</td></tr><tr><td><a href="https://www.icrc.org/en/war-and-law" rel="noopener" target="_blank">ICRC — War and Law</a></td><td>International humanitarian law</td></tr><tr><td><a href="https://www.un.org/securitycouncil/" rel="noopener" target="_blank">UN Security Council</a></td><td>Peace and security, Council work</td></tr></tbody></table></div><p class="notice">External resources open in a new tab. Always verify the current document version and the legal status of the source.</p></div></section>
 <!-- CRISIS VIEW -->
 <section class="view" id="view-crisis"><div class="crumb">Academy / Crisis</div><h1><span class="cr-title">CRISIS</span>: defend your country.</h1><p class="lead">Learn how to hold your position under pressure, study a worked example, then try the crisis room with your own country.</p><div class="view-grid"><aside class="side"><button class="active" onclick="showCrisis('rules')">Defend your country</button><button onclick="showCrisis('sample')">Sample: Article 51 plan</button><button onclick="showCrisis('room')">Crisis room</button><button onclick="showCrisis('map')">Global crisis map<span class="cm-new">NEW</span></button></aside><div class="content-panel" id="crisisContent"></div></div></section>
+
+<!-- ABOUT MUN ACADEMY VIEW -->
+<section class="view about-view" id="view-about">
+  <div class="about-hero">
+    <div class="about-eyebrow"><span class="about-eyebrow-line"></span> THE STORY BEHIND MUN ACADEMY</div>
+    <div class="about-hero-content">
+      <div class="about-hero-copy">
+        <div class="crumb">MUN Academy / About</div>
+        <h1>A journey that started with <span>inspiration.</span></h1>
+        <p class="lead">A personal journey through curiosity, diplomacy and the belief that finding your place in MUN should be easier for every student.</p>
+      </div>
+      <aside class="about-founder-note">
+        <div class="founder-role-badge" aria-label="Founder"><span class="founder-role-text">FOUNDER</span></div>
+        <strong>Samrat Sur Roy</strong>
+        <p>Student of Oakridge</p>
+        <div class="note-rule"></div>
+        <em>Built from a love of diplomacy and a desire to help others find their start.</em>
+        <details class="about-founder-more">
+          <summary><span>A note from me</span><b aria-hidden="true">+</b></summary>
+          <div class="about-founder-more-body">
+            <p>I created MUN Academy to make the first steps into Model UN clearer and less intimidating. I hope this space helps you find your voice, ask better questions and enjoy the process of diplomacy.</p>
+            <span>— Samrat</span>
+          </div>
+        </details>
+      </aside>
+    </div>
+  </div>
+
+  <div class="about-story">
+    <article class="about-chapter">
+      <div class="about-chapter-index"><span>01</span>THE BEGINNING</div>
+      <div class="about-chapter-copy">
+        <h2>It began with my inspiration.</h2>
+        <p>I've always been fascinated by Model United Nations. Growing up, I watched my elder brother participate in MUN, and his journey had a lasting influence on me. I saw him start out as a beginner and gradually develop into a delegate who earned prestigious awards. Watching his progress made me want to experience MUN for myself.</p>
+        <p>When I eventually started participating, I discovered something I genuinely loved: the opportunity to represent a country's perspective, engage in meaningful debate and speak diplomatically. It was more than just a competition. It was an experience that brought me real joy.</p>
+      </div>
+    </article>
+
+    <article class="about-chapter">
+      <div class="about-chapter-index"><span>02</span>THE LEARNING</div>
+      <div class="about-chapter-copy">
+        <h2>Then I discovered the challenge.</h2>
+        <p>As I became more involved in MUN, I began noticing how difficult the initial stages could be for beginners. Understanding committee procedures, researching a country's position, structuring speeches and knowing how to participate confidently can feel overwhelming when you're just starting out.</p>
+        <p>I wanted to understand MUN beyond simply participating. I began researching, learning from experienced delegates and seeking feedback and guidance from MUN experts and teachers. I continued taking part in conferences, gaining experience and earning placements along the way.</p>
+        <p>But my journey hasn't ended. I'm still learning, improving and discovering new things about diplomacy.</p>
+      </div>
+    </article>
+
+    <article class="about-chapter">
+      <div class="about-chapter-index"><span>03</span>THE IDEA</div>
+      <div class="about-chapter-copy">
+        <h2>A conversation that became an idea.</h2>
+        <p>Along the way, my friends started approaching me for help and guidance with MUN. They had questions, wanted to understand how things worked and needed support navigating their own beginnings. The encouragement and guidance I received from teachers and MUN experts also helped me think more carefully about how to make that support useful.</p>
+        <p>Those conversations made me think: why should learning MUN be unnecessarily difficult for someone just starting out?</p>
+        <p>I wanted to create something that brought together the knowledge, guidance and resources I had spent time discovering. Something that could help another student take their first steps with greater confidence.</p>
+        <p>That idea became <strong>MUN Academy.</strong></p>
+      </div>
+    </article>
+  </div>
+
+  <div class="about-mission-panel">
+    <div class="about-mission-label">04 / THE MISSION CONTINUES</div>
+    <h2>A platform shaped by a journey that is still unfolding.</h2>
+    <p>MUN Academy is my effort to make Model United Nations more accessible to everyone, regardless of their experience or starting point.</p>
+    <p>I want it to be a space where beginners can understand the fundamentals, developing delegates can strengthen their skills, and experienced participants can continue learning.</p>
+    <p>My friends have also been part of this journey, contributing ideas, asking questions and helping shape the platform around what students actually need.</p>
+    <p>This website is not the end of a journey. It is an extension of one that is still unfolding — and hopefully, the beginning of many more.</p>
+    <button class="btn primary" type="button" onclick="navigate('learn')">Explore the academy <span aria-hidden="true">→</span></button>
+  </div>
+
+  <div class="about-closing">
+    <div class="about-closing-label">THE REASON MUN ACADEMY EXISTS</div>
+    <p class="about-closing-line">Every delegate starts somewhere.<br/>MUN Academy is here to make that <strong>first step easier.</strong></p>
+    <div class="about-signature" aria-label="Founder of MUN Academy, Samrat Sur Roy">
+      <span class="about-signature-role">— FOUNDER OF MUN ACADEMY —</span>
+      <span class="about-signature-name">Samrat Sur Roy</span>
+    </div>
+  </div>
+</section>
 </main>
-<footer class="footer"><div class="footer-inner"><div class="footer-grid"><div><a class="brand" href="#home" onclick="showHome()"><img alt="MUN Academy emblem" class="brandmark" src="mun-academy-emblem.png"/><span class="brand-copy"><span class="brand-name">MUN ACADEMY</span><small class="brand-tagline">THE ONLY GUIDE YOU EVER NEED</small></span></a><p>A student-friendly academy for diplomacy, debate, international law and practical MUN skills.</p></div><div><h4>Learn</h4><a href="#learn" onclick="navigate('learn')">Learning paths</a><a href="#procedures" onclick="navigate('procedures')">Procedures &amp; rules</a><a href="#law" onclick="navigate('law')">Legal context</a></div><div><h4>Practise</h4><a href="#tools" onclick="navigate('tools')">Delegate tools</a><a href="#simulator" onclick="navigate('simulator')">Committee simulator</a><a href="#resources" onclick="navigate('resources')">Resources</a></div><div><h4>Principles</h4><a href="#law" onclick="navigate('law')">Legal accuracy</a><a href="#resources" onclick="navigate('resources')">Research sources</a><a href="#home" onclick="showToast('This is a prototype. Add your contact and privacy pages before public launch.')">Privacy &amp; contact</a></div></div><div class="copyright"><span>© 2026 MUN Academy · Educational prototype · <button class="replay-intro" onclick="playGavel()" type="button">Replay opening ▶</button></span><span>Built for curious minds and thoughtful delegates.</span><span class="creator-credit"><img alt="Portrait of Samrat Sur Roy" src="samrat-founder.jpg"/><span>Created by <strong>Samrat Sur Roy</strong> · Founder</span></span></div></div></footer>
+<footer class="footer"><div class="footer-inner"><div class="footer-grid"><div><a class="brand" href="#home" onclick="showHome()"><img alt="MUN Academy emblem" class="brandmark" src="mun-academy-emblem.png"/><span class="brand-copy"><span class="brand-name">MUN ACADEMY</span><small class="brand-tagline">THE ONLY GUIDE YOU EVER NEED</small></span></a><p>A student-friendly academy for diplomacy, debate, international law and practical MUN skills.</p></div><div><h4>Learn</h4><a href="#learn" onclick="navigate('learn')">Learning paths</a><a href="#procedures" onclick="navigate('procedures')">Procedures &amp; rules</a><a href="#law" onclick="navigate('law')">Legal context</a><a href="#about" onclick="navigate('about')">About MUN Academy</a></div><div><h4>Practise</h4><a href="#tools" onclick="navigate('tools')">Delegate tools</a><a href="#simulator" onclick="navigate('simulator')">Committee simulator</a><a href="#resources" onclick="navigate('resources')">Resources</a></div><div><h4>Principles</h4><a href="#law" onclick="navigate('law')">Legal accuracy</a><a href="#resources" onclick="navigate('resources')">Research sources</a><a href="#home" onclick="showToast('This is a prototype. Add your contact and privacy pages before public launch.')">Privacy &amp; contact</a></div></div><div class="copyright"><span>© 2026 MUN Academy · Educational prototype · <button class="replay-intro" onclick="playGavel()" type="button">Replay opening ▶</button></span><span>Built for curious minds and thoughtful delegates.</span><span class="creator-credit"><img alt="Portrait of Samrat Sur Roy" src="samrat-founder.jpg"/><span>Created by <strong>Samrat Sur Roy</strong> · Founder</span></span></div></div></footer>
 <div aria-labelledby="introTitle" aria-modal="true" class="modal" id="introModal" role="dialog"><div class="modal-card"><button aria-label="Close intro" class="close" onclick="closeIntro()">×</button><div class="eyebrow">Welcome to MUN Academy</div><h2 id="introTitle">Your World.<br/><span style="color:var(--teal)">Your Voice.</span></h2><p>Every nation has a voice. Every challenge needs dialogue. Your journey into diplomacy starts here.</p><button class="btn darkbtn" onclick="closeIntro()">Enter the academy →</button><p class="notice" style="margin-bottom:0">You can skip this introduction at any time.</p></div></div><div aria-live="polite" class="toast" id="toast" role="status"></div>
 <div aria-label="MUN Panda assistant" aria-modal="false" class="panda-chat" id="pandaChat" role="dialog">
 <div class="panda-head"><div aria-hidden="true" class="panda-face" data-panda=""></div><div><strong>MUN Panda</strong><small>Your Model United Nations assistant</small></div><button aria-label="Close assistant" class="panda-close" onclick="togglePandaChat(false)">×</button></div>
@@ -643,7 +823,7 @@ let m=document.createElement('div');m.className='modal show topic-modal';m.setAt
 function closeIntro(){$('introModal').classList.remove('show');if(window.globeKick)globeKick();try{sessionStorage.setItem('munIntroSeen','1')}catch(e){}}
 
 /* Menu links land directly on the info */
-const INFO_TARGET={learn:"#levelContent",glossary:"#glossaryResults",procedures:"#procContent",country:"#view-country .country-select-panel",law:"#view-law .callout",tools:"#toolContent",simulator:"#view-simulator .sim-banner",resources:"#view-resources .grid",crisis:"#crisisContent"};
+const INFO_TARGET={learn:"#levelContent",glossary:"#glossaryResults",procedures:"#procContent",country:"#view-country .country-select-panel",law:"#view-law .callout",about:"#view-about .about-hero-copy",tools:"#toolContent",simulator:"#view-simulator .sim-banner",resources:"#view-resources .grid",crisis:"#crisisContent"};
 function scrollToInfo(view){const t=document.querySelector(INFO_TARGET[view]||"");if(!t)return;requestAnimationFrame(()=>{const bar=document.querySelector(".topbar"),y=t.getBoundingClientRect().top+window.pageYOffset-(bar?bar.offsetHeight:0)-14;window.scrollTo({top:Math.max(0,y),behavior:window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})})}
 /* Crisis briefing cinematic: plays the first time Crisis is opened, and on demand */
 function playCrisisIntro(force){const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;if((window.__ciPlayed||reduce)&&!force)return;if(document.getElementById("crisisIntro"))return;window.__ciPlayed=true;
@@ -728,25 +908,32 @@ function addPandaMessage(text,who){const node=document.createElement('div');node
 (function(){const el=document.getElementById("gavelIntro");if(!el)return;
 let timers=[],ac=null,over=true;
 function bus(){if(ac._bus)return ac._bus;const m=ac.createGain();m.gain.value=.9;const c=ac.createDynamicsCompressor();m.connect(c);c.connect(ac.destination);const len=Math.floor(ac.sampleRate*.7),ib=ac.createBuffer(2,len,ac.sampleRate);for(let ch=0;ch<2;ch++){const d=ib.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.6)}const cv=ac.createConvolver();cv.buffer=ib;const wg=ac.createGain();wg.gain.value=.22;m.connect(cv);cv.connect(wg);wg.connect(c);ac._bus=m;return m}
-function knock(v){if(!ac||ac.state!=="running")return;try{const b=bus(),t=ac.currentTime;
-const n=Math.floor(ac.sampleRate*.03),nb=ac.createBuffer(1,n,ac.sampleRate),d=nb.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,4);
-const ns=ac.createBufferSource();ns.buffer=nb;const bp=ac.createBiquadFilter();bp.type="bandpass";bp.frequency.value=2600;bp.Q.value=.8;const ng=ac.createGain();ng.gain.value=v*1.1;ns.connect(bp);bp.connect(ng);ng.connect(b);ns.start(t);
-[[410,.9,.16],[830,.55,.11],[1330,.35,.08],[2150,.18,.05]].forEach(function(m){const o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.setValueAtTime(m[0]*1.04,t);o.frequency.exponentialRampToValueAtTime(m[0],t+.03);g.gain.setValueAtTime(v*m[1]*.55,t);g.gain.exponentialRampToValueAtTime(.0008,t+m[2]*2.2);o.connect(g);g.connect(b);o.start(t);o.stop(t+m[2]*2.3)});
-const o2=ac.createOscillator(),g2=ac.createGain();o2.type="sine";o2.frequency.setValueAtTime(150,t);o2.frequency.exponentialRampToValueAtTime(55,t+.09);g2.gain.setValueAtTime(v*.85,t);g2.gain.exponentialRampToValueAtTime(.001,t+.16);o2.connect(g2);g2.connect(b);o2.start(t);o2.stop(t+.18)}catch(e){}}
+const gavelHitAudio=document.getElementById("gavelHitAudio");
+let gavelSoundEnabled=true;
+function knock(i){
+  if(!gavelSoundEnabled||!gavelHitAudio)return;
+  try{
+    gavelHitAudio.pause();
+    gavelHitAudio.currentTime=0;
+    gavelHitAudio.volume=i===3?.98:(i===1?.90:.94);
+    const playback=gavelHitAudio.play();
+    if(playback&&playback.catch)playback.catch(function(){});
+  }catch(e){}
+}
 function whoosh(){if(!ac||ac.state!=="running")return;try{const b=bus(),t=ac.currentTime,n=Math.floor(ac.sampleRate*.36),nb=ac.createBuffer(1,n,ac.sampleRate),d=nb.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;const s=ac.createBufferSource();s.buffer=nb;const f=ac.createBiquadFilter();f.type="bandpass";f.Q.value=1.2;f.frequency.setValueAtTime(500,t);f.frequency.exponentialRampToValueAtTime(2400,t+.3);const g=ac.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.16,t+.28);g.gain.exponentialRampToValueAtTime(.0001,t+.36);s.connect(f);f.connect(g);g.connect(b);s.start(t)}catch(e){}}
-function bang(i){el.classList.remove("bang");void el.offsetWidth;el.classList.add("bang");knock(i===3?.9:.6);try{navigator.vibrate&&navigator.vibrate(i===3?70:35)}catch(e){}}
-function finish(){if(over)return;over=true;timers.forEach(clearTimeout);timers=[];const old=ac;ac=null;if(old&&old.close)setTimeout(function(){try{old.close()}catch(e){}},900);el.classList.add("leave");
+function bang(i){el.classList.remove("bang");void el.offsetWidth;el.classList.add("bang");if(i===1)knock(i);try{navigator.vibrate&&navigator.vibrate(i===3?70:35)}catch(e){}}
+function finish(){if(over)return;over=true;if(gavelHitAudio){gavelHitAudio.pause();try{gavelHitAudio.currentTime=0}catch(e){}}timers.forEach(clearTimeout);timers=[];const old=ac;ac=null;if(old&&old.close)setTimeout(function(){try{old.close()}catch(e){}},900);el.classList.add("leave");
 if(window.globeKick)globeKick();const c=document.querySelector(".hero2-copy");if(c){const k=Array.prototype.slice.call(c.children);k.forEach(function(n){n.style.animation="none"});void c.offsetWidth;k.forEach(function(n){n.style.animation=""})}
 setTimeout(function(){if(over){el.classList.add("done");document.body.style.overflow=""}},850)}
 function at(ms,f){timers.push(setTimeout(f,ms))}
 function begin(){el.classList.remove("gate");
 at(150,function(){el.classList.add("go")});at(740,whoosh);at(1500,whoosh);at(2270,whoosh);at(1046,function(){bang(1);el.classList.add("s1")});at(1814,function(){bang(2);el.classList.add("s2")});at(2582,function(){bang(3);el.classList.add("s3")});at(3300,function(){el.classList.add("s4")});at(4700,finish);at(9000,finish);
 const sk=document.getElementById("gvSkip");if(sk)try{sk.focus({preventScroll:true})}catch(e){}}
-function start(gate){timers.forEach(clearTimeout);timers=[];over=false;el.className="";el.style.animation="none";document.documentElement.classList.remove("gv-skip");document.body.style.overflow="hidden";window.scrollTo(0,0);
+function start(gate){gavelSoundEnabled=true;timers.forEach(clearTimeout);timers=[];over=false;el.className="";el.style.animation="none";document.documentElement.classList.remove("gv-skip");document.body.style.overflow="hidden";window.scrollTo(0,0);
 try{const A=window.AudioContext||window.webkitAudioContext;if(A){ac=new A();if(ac.state==="suspended")ac.resume().catch(function(){})}}catch(e){}
 if(gate===true&&ac){const a0=ac;let done=false;const go=function(){if(done||ac!==a0)return;done=true;if(a0.state==="running")begin();else{el.classList.add("gate");const en=document.getElementById("gvEnter");if(en)try{en.focus({preventScroll:true})}catch(e){}}};try{a0.resume().then(go,go)}catch(e){}at(350,go)}else begin()}
 function enterWithSound(){if(over)return;const old=ac;ac=null;if(old&&old.close)try{old.close()}catch(e){}start(false)}
-function enterMuted(){if(over)return;const old=ac;ac=null;if(old&&old.close)try{old.close()}catch(e){}timers.forEach(clearTimeout);timers=[];begin()}
+function enterMuted(){if(over)return;gavelSoundEnabled=false;const old=ac;ac=null;if(old&&old.close)try{old.close()}catch(e){}timers.forEach(clearTimeout);timers=[];begin()}
 window.playGavel=start;
 el.addEventListener("click",finish);
 const gt=document.getElementById("gvGate"),en=document.getElementById("gvEnter"),mu=document.getElementById("gvMute");
@@ -854,15 +1041,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('introModal').cla
 
 (function(){var d=document.querySelector('.dusk');if(!d||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var t=false;function u(){t=false;var r=d.getBoundingClientRect(),vh=innerHeight;d.style.setProperty('--p',Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height))).toFixed(3))}function q(){if(!t){t=true;requestAnimationFrame(u)}}addEventListener('scroll',q,{passive:true});addEventListener('resize',q);u()})();
 </script>
-<div id="munStoryFilm" aria-label="The story behind MUN Academy" role="dialog" aria-modal="true">
-<button class="film-close" type="button" onclick="closeMunStoryFilm()" aria-label="Close story">×</button>
-<div class="film-scene active" data-scene="1"><div class="film-bg"></div><div class="film-visual"><svg viewBox="0 0 900 480" fill="none"><path d="M40 430H860M110 410V90H790V410M150 410V120H750V410M190 410V160H710V410" stroke="#d5b879" stroke-width="2"/><path d="M260 410V250Q450 100 640 250V410" stroke="#d5b879" stroke-width="2"/><path d="M450 145V410M320 410V300M580 410V300" stroke="#d5b879" stroke-width="2"/><circle cx="450" cy="225" r="60" stroke="#d5b879" stroke-width="2"/><path d="M410 225H490M450 185V265" stroke="#d5b879" stroke-width="2"/></svg></div><div class="film-atmosphere"></div><div class="film-content"><div class="film-eyebrow">The story behind MUN Academy · 01</div><h1 class="film-title">Every journey<br>begins somewhere.</h1><p class="film-copy">And sometimes, it begins with a few questions.</p></div></div>
-<div class="film-scene" data-scene="2"><div class="film-bg"></div><div class="film-visual"><svg viewBox="0 0 900 480" fill="none"><path d="M170 370L270 130L620 130L730 370Z" fill="#0b1725" stroke="#d5b879" stroke-width="2"/><path d="M310 180H580M310 220H530M310 260H560M310 300H500" stroke="#d5b879" stroke-opacity=".6" stroke-width="7"/><path d="M200 370H700" stroke="#d5b879" stroke-width="3"/><circle cx="660" cy="160" r="55" stroke="#d5b879" stroke-opacity=".45" stroke-width="2"/></svg></div><div class="film-atmosphere"></div><div class="film-content"><div class="film-eyebrow">The questions · 02</div><h1 class="film-title">Where do you<br>even begin?</h1><p class="film-copy">Committee procedure. Agenda research. Position papers. Resolutions. Speeches. For many students, Model United Nations can feel like a world of its own — with no clear starting point.</p></div></div>
-<div class="film-scene" data-scene="3"><div class="film-bg"></div><div class="film-visual"><svg viewBox="0 0 900 480" fill="none"><circle cx="330" cy="175" r="60" fill="#101d2b" stroke="#d5b879" stroke-width="2"/><circle cx="570" cy="175" r="60" fill="#101d2b" stroke="#d5b879" stroke-width="2"/><path d="M220 390V300Q220 250 330 250Q440 250 440 300V390M460 390V300Q460 250 570 250Q680 250 680 300V390" fill="#0c1724" stroke="#d5b879" stroke-width="2"/><path d="M390 215L510 215" stroke="#d5b879" stroke-width="3" stroke-dasharray="8 10"/><circle cx="450" cy="215" r="10" fill="#d5b879"/></svg></div><div class="film-atmosphere"></div><div class="film-content"><div class="film-eyebrow">The inspiration · 03</div><h1 class="film-title">It started with<br>friends asking for help.</h1><p class="film-copy">I was always happy to help them learn, prepare and find their footing. Then I realised <strong>many more students faced the same challenges</strong> — and needed somewhere to turn.</p></div></div>
-<div class="film-scene" data-scene="4"><div class="film-bg"></div><div class="film-visual"><svg viewBox="0 0 900 480" fill="none"><rect x="160" y="90" width="580" height="300" rx="12" fill="#081321" stroke="#d5b879" stroke-width="2"/><rect x="195" y="125" width="510" height="230" fill="#10243b" stroke="#d5b879" stroke-opacity=".5"/><path d="M250 190H650M250 235H590M250 280H625" stroke="#d5b879" stroke-opacity=".55" stroke-width="9"/><circle cx="450" cy="325" r="12" fill="#d5b879"/><path d="M120 410H780" stroke="#d5b879" stroke-width="2"/></svg></div><div class="film-atmosphere"></div><div class="film-content"><div class="film-eyebrow">The idea · 04</div><h1 class="film-title">So I created<br>MUN Academy.</h1><p class="film-copy">A learning space built to make MUN more accessible — bringing together guidance on procedure, research, international law, public speaking, resolution writing, diplomacy and negotiation.</p></div></div>
-<div class="film-scene" data-scene="5"><div class="film-bg"></div><div class="film-visual"><svg viewBox="0 0 900 480" fill="none"><circle cx="450" cy="240" r="170" stroke="#d5b879" stroke-opacity=".18" stroke-width="2"/><circle cx="450" cy="240" r="125" stroke="#d5b879" stroke-opacity=".3" stroke-width="2"/><circle cx="450" cy="240" r="80" stroke="#d5b879" stroke-opacity=".6" stroke-width="2"/><path d="M450 70V410M280 240H620" stroke="#d5b879" stroke-opacity=".3" stroke-width="2"/></svg></div><div class="film-atmosphere"></div><div class="film-content"><div class="film-eyebrow">The mission · 05</div><h1 class="film-title">Every delegate<br>deserves a place to start.</h1><p class="film-copy">No matter your experience, your ideas deserve to be heard. This is what MUN Academy is here for.</p><div class="film-final-mark">MUN ACADEMY</div><div class="film-final-tag">RESEARCH · SPEAK · NEGOTIATE · LEAD</div></div></div>
-<div class="film-controls"><button class="film-control" type="button" onclick="filmTogglePause()" id="filmPauseBtn">Ⅱ Pause</button><button class="film-control" type="button" onclick="filmToggleSound()" id="filmSoundBtn">♫ Sound off</button><div class="film-progress" id="filmProgress"><span></span><span></span><span></span><span></span><span></span></div><span class="film-counter" id="filmCounter">01 / 05</span><button class="film-control" type="button" onclick="filmNext()" id="filmNextBtn">Next →</button></div>
-</div>
 <script src="right-of-reply.js"></script><script src="legal-intro.js"></script><script src="speech-planner-ui.js"></script><script src="news-config.js"></script><script src="crisis-data.js"></script><script src="crisis-map.js"></script>
 <script>
 function voiceCoachMarkup(){return `<div class="sc-wrap" id="scWrap"><div class="sc-top"><span class="sc-label">Voice practice studio</span><span class="sc-status" id="scStatus">READY</span></div><h2 class="sc-title">Find your floor voice.</h2><p class="sc-sub">Practise out loud. The coach tracks your words and delivery while you speak, then gives you a report based on your session.</p><div class="sc-modes" role="group" aria-label="Practice mode"><button class="sc-mode active" data-mode="opening" onclick="scSetMode('opening',this)">Opening Speech</button><button class="sc-mode" data-mode="caucus" onclick="scSetMode('caucus',this)">Moderated Caucus</button><button class="sc-mode" data-mode="free" onclick="scSetMode('free',this)">Free Practice</button></div><div class="sc-topic" id="scTopic">Build a clear 60-second opening: position, evidence, solution, close.</div><div class="sc-stage"><div class="sc-orbit"><div class="sc-ring"></div><div class="sc-ring"></div><div class="sc-ring"></div><div class="sc-core"><div class="sc-mic"></div></div><div class="sc-waves" aria-hidden="true">${Array.from({length:21},()=>'<i></i>').join('')}</div></div></div><div class="sc-stats"><div class="sc-stat"><span>Time</span><strong id="scTime">00:00</strong></div><div class="sc-stat"><span>Words</span><strong id="scWords">0</strong></div><div class="sc-stat"><span>Fillers</span><strong id="scFillers">0</strong></div></div><div class="sc-controls"><button class="sc-btn" id="scStart" onclick="scStart()">Start speaking</button><button class="sc-btn secondary" id="scEnd" onclick="scEnd()" disabled>End session</button><button class="sc-btn secondary" id="scAgain" onclick="scReset()" style="display:none">Try again</button></div><div id="scError"></div><div class="sc-transcript"><div class="sc-transcript-head"><span>Live transcript</span><span id="scTranscriptHint">Transcript appears as you speak</span></div><div class="sc-transcript-text empty" id="scTranscript">Your words will appear here once the session starts.</div></div><div id="scReport"></div><p class="sc-note">Microphone access is handled by your browser. Speech recognition availability varies by browser/device. Pace and filler counts are estimates based on the recognised transcript; this tool does not judge your voice, accent or speaking ability.</p></div>`}
